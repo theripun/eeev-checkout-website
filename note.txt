@@ -1,0 +1,8 @@
+# API Configuration
+NEXT_PUBLIC_API_URL=https://eeev-api.intellaris.co/api
+
+# Encryption Key (should be the same as used in the main website)
+NEXT_PUBLIC_ENCRYPTION_KEY=
+
+# Checkout Website URL
+NEXT_PUBLIC_CHECKOUT_URL=https://www.intellaris.co/checkout
